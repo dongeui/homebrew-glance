@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Glance Changelog</title>
+    <link>https://dongeui.github.io/homebrew-glance/appcast.xml</link>
+    <!-- 릴리즈 시 GitHub Actions가 자동으로 항목을 추가합니다 -->
+  </channel>
+</rss>
